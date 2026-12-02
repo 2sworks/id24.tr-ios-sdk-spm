@@ -379,8 +379,9 @@ extern "C" {
 /// from the key window’s root.
 /// Used by the SDK only for low-level failures raised outside any module screen — socket
 /// errors in <code>IdentifySDK/Identify.swift</code> and request errors in <code>SDKNetwork</code>. Module screens
-/// present their own themed alerts through <code>IDAlertView</code> instead, so anything shown from
-/// here is deliberately unthemed.
+/// present their own themed alerts through the <code>idAlert(item:)</code> /
+/// <code>idAlert(isPresented:alert:)</code> modifiers with an <code>IDAlertModel</code> instead, so anything shown
+/// from here is deliberately unthemed.
 SWIFT_CLASS("_TtC11IdentifySDK16AlertViewManager")
 @interface AlertViewManager : NSObject
 - (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
@@ -513,7 +514,7 @@ SWIFT_CLASS("_TtC11IdentifySDK12WebRTCClient")
 /// \param buffer The payload; forwarded as data when binary, as text otherwise.
 ///
 - (void)dataChannel:(RTCDataChannel * _Nonnull)dataChannel didReceiveMessageWithBuffer:(RTCDataBuffer * _Nonnull)buffer;
-/// Notifies the delegate once the data channel reaches the open state.
+/// Logs data channel state changes; the delegate is not notified.
 /// \param dataChannel The channel whose state changed.
 ///
 - (void)dataChannelDidChangeState:(RTCDataChannel * _Nonnull)dataChannel;
@@ -523,7 +524,8 @@ SWIFT_CLASS("_TtC11IdentifySDK12WebRTCClient")
 @class RTCMediaStream;
 @class RTCIceCandidate;
 @interface WebRTCClient (SWIFT_EXTENSION(IdentifySDK))
-/// Reports SDP signalling state changes; logged only.
+/// Logs SDP signalling state changes; on <code>.closed</code> it also reports the disconnect to the
+/// delegate.
 /// \param peerConnection The connection reporting the change.
 ///
 /// \param stateChanged The new signalling state.
@@ -557,7 +559,8 @@ SWIFT_CLASS("_TtC11IdentifySDK12WebRTCClient")
 /// \param stream The stream that was removed.
 ///
 - (void)peerConnection:(RTCPeerConnection * _Nonnull)peerConnection didRemoveStream:(RTCMediaStream * _Nonnull)stream;
-/// Adopts a data channel opened by the remote peer and notifies the delegate.
+/// Notifies the delegate that the remote peer opened a data channel; the channel itself is
+/// not kept.
 /// \param peerConnection The connection reporting the channel.
 ///
 /// \param dataChannel The newly opened channel.

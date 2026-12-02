@@ -4,6 +4,7 @@
 // swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.2
 import ARKit
 @preconcurrency import AVFoundation
+import Accelerate
 import AudioToolbox
 import CoreImage.CIFilterBuiltins
 import Combine
@@ -13,6 +14,7 @@ import CoreData
 import CoreGraphics
 import CoreHaptics
 import CoreImage
+import CoreMedia
 import CoreMotion
 @preconcurrency import CoreNFC
 import CoreText
@@ -47,6 +49,238 @@ import _StringProcessing
 import _SwiftConcurrencyShims
 import simd
 import zlib
+@_Concurrency::MainActor @preconcurrency public struct SDKAppointmentPanelView : SwiftUICore::View, Swift::Sendable {
+  @_Concurrency::MainActor @preconcurrency public init(controller: IdentifySDK::SDKAppointmentController, onExit: (() -> Swift::Void)? = nil)
+  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
+    get
+  }
+  public typealias Body = @_opaqueReturnTypeOf("$s11IdentifySDK23SDKAppointmentPanelViewV4bodyQrvp", 0) __
+}
+@_Concurrency::MainActor @preconcurrency public struct SDKAppointmentLoadingScreen : SwiftUICore::View, Swift::Sendable {
+  @_Concurrency::MainActor @preconcurrency public init()
+  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
+    get
+  }
+  public typealias Body = @_opaqueReturnTypeOf("$s11IdentifySDK27SDKAppointmentLoadingScreenV4bodyQrvp", 0) __
+}
+@_Concurrency::MainActor @preconcurrency public struct SDKAppointmentStatusErrorScreen : SwiftUICore::View, Swift::Sendable {
+  @_Concurrency::MainActor @preconcurrency public init(view: IdentifySDK::SDKAppointmentView, controller: IdentifySDK::SDKAppointmentController)
+  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
+    get
+  }
+  public typealias Body = @_opaqueReturnTypeOf("$s11IdentifySDK31SDKAppointmentStatusErrorScreenV4bodyQrvp", 0) __
+}
+@_Concurrency::MainActor @preconcurrency public struct SDKAppointmentChoiceScreen : SwiftUICore::View, Swift::Sendable {
+  @_Concurrency::MainActor @preconcurrency public init(view: IdentifySDK::SDKAppointmentView, controller: IdentifySDK::SDKAppointmentController)
+  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
+    get
+  }
+  public typealias Body = @_opaqueReturnTypeOf("$s11IdentifySDK26SDKAppointmentChoiceScreenV4bodyQrvp", 0) __
+}
+@_Concurrency::MainActor @preconcurrency public struct SDKAppointmentSlotsScreen : SwiftUICore::View, Swift::Sendable {
+  @_Concurrency::MainActor @preconcurrency public init(view: IdentifySDK::SDKAppointmentView, controller: IdentifySDK::SDKAppointmentController)
+  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
+    get
+  }
+  public typealias Body = @_opaqueReturnTypeOf("$s11IdentifySDK25SDKAppointmentSlotsScreenV4bodyQrvp", 0) __
+}
+@_Concurrency::MainActor @preconcurrency public struct SDKAppointmentConfirmScreen : SwiftUICore::View, Swift::Sendable {
+  @_Concurrency::MainActor @preconcurrency public init(view: IdentifySDK::SDKAppointmentView, controller: IdentifySDK::SDKAppointmentController)
+  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
+    get
+  }
+  public typealias Body = @_opaqueReturnTypeOf("$s11IdentifySDK27SDKAppointmentConfirmScreenV4bodyQrvp", 0) __
+}
+@_Concurrency::MainActor @preconcurrency public struct SDKAppointmentResultScreen : SwiftUICore::View, Swift::Sendable {
+  @_Concurrency::MainActor @preconcurrency public init(view: IdentifySDK::SDKAppointmentView, controller: IdentifySDK::SDKAppointmentController)
+  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
+    get
+  }
+  public typealias Body = @_opaqueReturnTypeOf("$s11IdentifySDK26SDKAppointmentResultScreenV4bodyQrvp", 0) __
+}
+@_Concurrency::MainActor @preconcurrency public struct SDKAppointmentCardScreen : SwiftUICore::View, Swift::Sendable {
+  @_Concurrency::MainActor @preconcurrency public init(view: IdentifySDK::SDKAppointmentView, controller: IdentifySDK::SDKAppointmentController, onExit: (() -> Swift::Void)? = nil)
+  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
+    get
+  }
+  public typealias Body = @_opaqueReturnTypeOf("$s11IdentifySDK24SDKAppointmentCardScreenV4bodyQrvp", 0) __
+}
+@_Concurrency::MainActor @preconcurrency public struct SDKAppointmentWaitBox : SwiftUICore::View, Swift::Sendable {
+  @_Concurrency::MainActor @preconcurrency public init(wait: IdentifySDK::SDKAppointmentWaitView, dateLabel: Swift::String?)
+  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
+    get
+  }
+  public typealias Body = @_opaqueReturnTypeOf("$s11IdentifySDK21SDKAppointmentWaitBoxV4bodyQrvp", 0) __
+}
+@_Concurrency::MainActor @preconcurrency public struct SDKAppointmentBookFromWaitRow : SwiftUICore::View, Swift::Sendable {
+  @_Concurrency::MainActor @preconcurrency public init(action: @escaping () -> Swift::Void)
+  @_Concurrency::MainActor @preconcurrency public var body: some SwiftUICore::View {
+    get
+  }
+  public typealias Body = @_opaqueReturnTypeOf("$s11IdentifySDK29SDKAppointmentBookFromWaitRowV4bodyQrvp", 0) __
+}
+@_hasMissingDesignatedInitializers @_Concurrency::MainActor final public class SDKAppointmentController : Foundation::ObservableObject {
+  @Combine::Published<IdentifySDK::SDKAppointmentView> @_projectedValueProperty($view) @_Concurrency::MainActor final public var view: IdentifySDK::SDKAppointmentView {
+    get
+  }
+  @_Concurrency::MainActor final public var $view: Combine::Published<IdentifySDK::SDKAppointmentView>.Combine::Publisher {
+    get
+  }
+  @_Concurrency::MainActor final public func talkNow()
+  @_Concurrency::MainActor final public func book()
+  @_Concurrency::MainActor final public func bookFromWait()
+  @_Concurrency::MainActor final public func changeTime()
+  @_Concurrency::MainActor final public func selectDate(_ date: Swift::String)
+  @_Concurrency::MainActor final public func selectSlot(_ startsAt: Swift::String)
+  @_Concurrency::MainActor final public func confirm()
+  @_Concurrency::MainActor final public func previous()
+  @_Concurrency::MainActor final public func back()
+  @_Concurrency::MainActor final public func reloadSlots()
+  @_Concurrency::MainActor final public func noticeOk()
+  @_Concurrency::MainActor final public func resultOk()
+  @_Concurrency::MainActor final public func joinNow()
+  @_Concurrency::MainActor final public func dismissNoChanges()
+  @_Concurrency::MainActor final public func askCancel()
+  @_Concurrency::MainActor final public func dismissCancel()
+  @_Concurrency::MainActor final public func confirmCancel()
+  @_Concurrency::MainActor final public func retryStatus()
+  public typealias ObjectWillChangePublisher = Combine::ObservableObjectPublisher
+  @objc deinit
+}
+public struct SDKAppointmentScreen : Swift::RawRepresentable, Swift::Hashable, Swift::CustomStringConvertible, Swift::Sendable {
+  public let rawValue: Swift::String
+  public init(rawValue: Swift::String)
+  public var description: Swift::String {
+    get
+  }
+  public static let none: IdentifySDK::SDKAppointmentScreen
+  public static let loading: IdentifySDK::SDKAppointmentScreen
+  public static let statusError: IdentifySDK::SDKAppointmentScreen
+  public static let selection: IdentifySDK::SDKAppointmentScreen
+  public static let slots: IdentifySDK::SDKAppointmentScreen
+  public static let confirm: IdentifySDK::SDKAppointmentScreen
+  public static let result: IdentifySDK::SDKAppointmentScreen
+  public static let card: IdentifySDK::SDKAppointmentScreen
+  public static let queueWait: IdentifySDK::SDKAppointmentScreen
+  public static let appointmentWait: IdentifySDK::SDKAppointmentScreen
+  public var isPanel: Swift::Bool {
+    get
+  }
+  public typealias RawValue = Swift::String
+}
+public struct SDKAppointmentView : Swift::Equatable, Swift::Sendable {
+  public let screen: IdentifySDK::SDKAppointmentScreen
+  public let busy: Swift::Bool
+  public let message: IdentifySDK::SDKAppointmentMessage?
+  public let canBook: Swift::Bool
+  public let canBookFromWait: Swift::Bool
+  public let canRetryStatus: Swift::Bool
+  public let slots: IdentifySDK::SDKAppointmentSlotsView?
+  public let confirm: IdentifySDK::SDKAppointmentConfirmView?
+  public let appointment: IdentifySDK::SDKAppointmentDetailsView?
+  public let card: IdentifySDK::SDKAppointmentCardView?
+  public let wait: IdentifySDK::SDKAppointmentWaitView?
+  public var queueFallbackText: Swift::String?
+  public static func == (a: IdentifySDK::SDKAppointmentView, b: IdentifySDK::SDKAppointmentView) -> Swift::Bool
+}
+public struct SDKAppointmentMessage : Swift::Equatable, Swift::Sendable {
+  public struct Kind : Swift::RawRepresentable, Swift::Hashable, Swift::Sendable {
+    public let rawValue: Swift::String
+    public init(rawValue: Swift::String)
+    public static let info: IdentifySDK::SDKAppointmentMessage.IdentifySDK::Kind
+    public static let error: IdentifySDK::SDKAppointmentMessage.IdentifySDK::Kind
+    public typealias RawValue = Swift::String
+  }
+  public let key: Swift::String
+  public let kind: IdentifySDK::SDKAppointmentMessage.IdentifySDK::Kind
+  public let text: Swift::String
+  public static func == (a: IdentifySDK::SDKAppointmentMessage, b: IdentifySDK::SDKAppointmentMessage) -> Swift::Bool
+}
+public struct SDKAppointmentSlotsView : Swift::Equatable, Swift::Sendable {
+  public struct Phase : Swift::RawRepresentable, Swift::Hashable, Swift::Sendable {
+    public let rawValue: Swift::String
+    public init(rawValue: Swift::String)
+    public static let idle: IdentifySDK::SDKAppointmentSlotsView.IdentifySDK::Phase
+    public static let loading: IdentifySDK::SDKAppointmentSlotsView.IdentifySDK::Phase
+    public static let error: IdentifySDK::SDKAppointmentSlotsView.IdentifySDK::Phase
+    public static let empty: IdentifySDK::SDKAppointmentSlotsView.IdentifySDK::Phase
+    public static let ready: IdentifySDK::SDKAppointmentSlotsView.IdentifySDK::Phase
+    public typealias RawValue = Swift::String
+  }
+  public let phase: IdentifySDK::SDKAppointmentSlotsView.IdentifySDK::Phase
+  public let emptyTalkNow: Swift::Bool
+  public let days: [IdentifySDK::SDKAppointmentDayView]
+  public let times: [IdentifySDK::SDKAppointmentTimeView]
+  public let selectedDate: Swift::String?
+  public let monthLabel: Swift::String?
+  public static func == (a: IdentifySDK::SDKAppointmentSlotsView, b: IdentifySDK::SDKAppointmentSlotsView) -> Swift::Bool
+}
+public struct SDKAppointmentDayView : Swift::Equatable, Swift::Identifiable, Swift::Sendable {
+  public var id: Swift::String {
+    get
+  }
+  public let date: Swift::String
+  public let weekdayLabel: Swift::String
+  public let dayLabel: Swift::String
+  public let monthLabel: Swift::String
+  public let dateLabel: Swift::String
+  public let disabled: Swift::Bool
+  public let selected: Swift::Bool
+  public static func == (a: IdentifySDK::SDKAppointmentDayView, b: IdentifySDK::SDKAppointmentDayView) -> Swift::Bool
+  public typealias ID = Swift::String
+}
+public struct SDKAppointmentTimeView : Swift::Equatable, Swift::Identifiable, Swift::Sendable {
+  public var id: Swift::String {
+    get
+  }
+  public let startsAt: Swift::String
+  public let label: Swift::String
+  public let disabled: Swift::Bool
+  public static func == (a: IdentifySDK::SDKAppointmentTimeView, b: IdentifySDK::SDKAppointmentTimeView) -> Swift::Bool
+  public typealias ID = Swift::String
+}
+public struct SDKAppointmentConfirmView : Swift::Equatable, Swift::Sendable {
+  public let dateLabel: Swift::String
+  public let timeLabel: Swift::String
+  public let endTimeLabel: Swift::String?
+  public let notice: Swift::Bool
+  public static func == (a: IdentifySDK::SDKAppointmentConfirmView, b: IdentifySDK::SDKAppointmentConfirmView) -> Swift::Bool
+}
+public struct SDKAppointmentDetailsView : Swift::Equatable, Swift::Sendable {
+  public let info: IdentifySDK::SDKAppointmentInfo
+  public let dateLabel: Swift::String
+  public let timeLabel: Swift::String
+  public let endTimeLabel: Swift::String
+  public static func == (a: IdentifySDK::SDKAppointmentDetailsView, b: IdentifySDK::SDKAppointmentDetailsView) -> Swift::Bool
+}
+public struct SDKAppointmentCardView : Swift::Equatable, Swift::Sendable {
+  public let remainingText: Swift::String?
+  public let changesLeft: Swift::Int
+  public let changesLeftText: Swift::String
+  public let changeEnabled: Swift::Bool
+  public let cutoffWarning: Swift::String?
+  public let cancelAsk: Swift::Bool
+  public let noChangesAlert: Swift::Bool
+  public let canJoin: Swift::Bool
+  public static func == (a: IdentifySDK::SDKAppointmentCardView, b: IdentifySDK::SDKAppointmentCardView) -> Swift::Bool
+}
+public struct SDKAppointmentWaitView : Swift::Equatable, Swift::Sendable {
+  public let titleText: Swift::String
+  public let statusText: Swift::String
+  public let operatorReady: Swift::Bool
+  public static func == (a: IdentifySDK::SDKAppointmentWaitView, b: IdentifySDK::SDKAppointmentWaitView) -> Swift::Bool
+}
+public struct SDKAppointmentInfo : Swift::Equatable, Swift::CustomStringConvertible, Swift::Sendable {
+  public let id: Swift::String
+  public let startsAt: Swift::String
+  public let endsAt: Swift::String
+  public let startsAtEpochMillis: Swift::Int64
+  public let endsAtEpochMillis: Swift::Int64
+  public var description: Swift::String {
+    get
+  }
+  public static func == (a: IdentifySDK::SDKAppointmentInfo, b: IdentifySDK::SDKAppointmentInfo) -> Swift::Bool
+}
 @_hasMissingDesignatedInitializers public class SDKNetworkOptions {
   public var timeoutIntervalForRequest: Swift::Int?
   public var timeoutIntervalForResource: Swift::Int?
@@ -622,6 +856,12 @@ extension Foundation::URLSessionConfiguration {
   }
 }
 public typealias AFResult<Success> = Swift::Result<Success, IdentifySDK::AFError>
+@objc @_hasMissingDesignatedInitializers final public class SDKWebSocket : ObjectiveC::NSObject {
+  final public var isConnected: Swift::Bool {
+    get
+  }
+  @objc deinit
+}
 public protocol URLConvertible : Swift::Sendable {
   func asURL() throws -> Foundation::URL
 }
@@ -1014,6 +1254,7 @@ public enum SDKSocketCloseCode : Swift::UInt16, Swift::Sendable {
   case unknownWsError
   case authRejected
   case roomOccupied
+  case noSignLanguageAgent
   case networkUnreachable
   case transportError
   case unexpectedDrop
@@ -1183,6 +1424,9 @@ public protocol LoadingViewDelegate {
 }
 public protocol SDKSocketListener : AnyObject {
   @_Concurrency::MainActor func listenSocketMessage(message: IdentifySDK::SDKCallActions)
+}
+public protocol SDKSignLanguageListener : AnyObject {
+  @_Concurrency::MainActor func signLanguageUnavailable()
 }
 public protocol IdentifyManagerListener : AnyObject {
   @_Concurrency::MainActor func sdkResponse(stats: IdentifySDK::IdentifyListener)
@@ -2259,9 +2503,9 @@ public class PACEInfo : IdentifySDK::SecurityInfo {
   public var speech_expected_sentence: Swift::String?
   public var video_record_speech_threshold: Swift::Double?
   public var video_record_duration: Swift::Int?
+  required public init(from decoder: any Swift::Decoder) throws
   @objc deinit
   public func encode(to encoder: any Swift::Encoder) throws
-  required public init(from decoder: any Swift::Decoder) throws
 }
 @_hasMissingDesignatedInitializers public class RoomResponse : Swift::Codable {
   public var result: Swift::Bool?
@@ -2281,14 +2525,14 @@ public struct SpeechTranscribeResponse : Swift::Codable, Swift::Sendable {
   public init(from decoder: any Swift::Decoder) throws
 }
 @_hasMissingDesignatedInitializers public class SDKEmptyResponse : Swift::Codable {
+  required public init(from decoder: any Swift::Decoder) throws
   @objc deinit
   public func encode(to encoder: any Swift::Encoder) throws
-  required public init(from decoder: any Swift::Decoder) throws
 }
 @_hasMissingDesignatedInitializers public class SMSData : Swift::Codable {
+  required public init(from decoder: any Swift::Decoder) throws
   @objc deinit
   public func encode(to encoder: any Swift::Encoder) throws
-  required public init(from decoder: any Swift::Decoder) throws
 }
 @_hasMissingDesignatedInitializers public class SmsJson : Swift::Codable {
   @objc deinit
@@ -2862,6 +3106,7 @@ public enum ScanningError : Foundation::LocalizedError, Swift::Sendable {
   case recognitionFailed(Swift::String)
   case profileNotFound(Swift::String)
   case timeout
+  case manualCaptureRejected(IdentifySDK::ManualCaptureRejection)
   public var errorDescription: Swift::String? {
     get
   }
@@ -3538,13 +3783,75 @@ public struct ScannerAutomation : Swift::Sendable {
   public var ultraWideLensSwitch: Swift::Bool
   public var wideLensRecovery: Swift::Bool
   public var manualCaptureFallback: Swift::Bool
+  public var manualCapturePolicy: IdentifySDK::ManualCapturePolicy
   public var glareGate: Swift::Bool
   public var exposureBoost: Swift::Bool
   public var fieldLocking: Swift::Bool
   public var facePhotoCheck: Swift::Bool
   public var guidanceSpeech: Swift::Bool
-  public init(autoTorch: Swift::Bool = false, ultraWideLensSwitch: Swift::Bool = true, wideLensRecovery: Swift::Bool = true, manualCaptureFallback: Swift::Bool = true, glareGate: Swift::Bool = true, exposureBoost: Swift::Bool = true, fieldLocking: Swift::Bool = true, facePhotoCheck: Swift::Bool = true, guidanceSpeech: Swift::Bool = true)
+  public init(autoTorch: Swift::Bool = false, ultraWideLensSwitch: Swift::Bool = true, wideLensRecovery: Swift::Bool = true, manualCaptureFallback: Swift::Bool = true, glareGate: Swift::Bool = true, exposureBoost: Swift::Bool = true, fieldLocking: Swift::Bool = true, facePhotoCheck: Swift::Bool = true, guidanceSpeech: Swift::Bool = true, manualCapturePolicy: IdentifySDK::ManualCapturePolicy = .default)
   nonisolated(unsafe) public static var `default`: IdentifySDK::ScannerAutomation
+}
+public enum ManualCaptureRejection : Swift::String, Swift::CaseIterable, Swift::Sendable {
+  case cardNotFound
+  case cardTilted
+  case wrongSide
+  case wrongDocument
+  case blurry
+  case looseCrop
+  public init?(rawValue: Swift::String)
+  public typealias AllCases = [IdentifySDK::ManualCaptureRejection]
+  public typealias RawValue = Swift::String
+  nonisolated public static var allCases: [IdentifySDK::ManualCaptureRejection] {
+    get
+  }
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public enum ManualCaptureAction : Swift::String, Swift::CaseIterable, Swift::Sendable {
+  case guide
+  case captureAndValidate
+  case captureAndFail
+  public init?(rawValue: Swift::String)
+  public typealias AllCases = [IdentifySDK::ManualCaptureAction]
+  public typealias RawValue = Swift::String
+  nonisolated public static var allCases: [IdentifySDK::ManualCaptureAction] {
+    get
+  }
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public enum WrongSideGuidance : Swift::String, Swift::CaseIterable, Swift::Sendable {
+  case off
+  case live
+  case manualTap
+  case liveAndManualTap
+  public var showsLive: Swift::Bool {
+    get
+  }
+  public var showsOnManualTap: Swift::Bool {
+    get
+  }
+  public init?(rawValue: Swift::String)
+  public typealias AllCases = [IdentifySDK::WrongSideGuidance]
+  public typealias RawValue = Swift::String
+  nonisolated public static var allCases: [IdentifySDK::WrongSideGuidance] {
+    get
+  }
+  public var rawValue: Swift::String {
+    get
+  }
+}
+public struct ManualCapturePolicy : Swift::Equatable, Swift::Sendable {
+  public var action: IdentifySDK::ManualCaptureAction
+  public var appliesTo: [IdentifySDK::ManualCaptureRejection]
+  public var rejectsBeforeAction: Swift::Int
+  public var wrongSideGuidance: IdentifySDK::WrongSideGuidance
+  public init(action: IdentifySDK::ManualCaptureAction = .guide, appliesTo: [IdentifySDK::ManualCaptureRejection] = ManualCaptureRejection.allCases, rejectsBeforeAction: Swift::Int = 0, wrongSideGuidance: IdentifySDK::WrongSideGuidance = .live)
+  public static let `default`: IdentifySDK::ManualCapturePolicy
+  public static func == (a: IdentifySDK::ManualCapturePolicy, b: IdentifySDK::ManualCapturePolicy) -> Swift::Bool
 }
 public enum ScannerGuidancePosition : Swift::Equatable, Swift::Sendable {
   case bottom
@@ -4369,12 +4676,6 @@ extension IdentifySDK::SDKCallLivenessAnalyzer : ARKit::ARSessionDelegate {
   @objc final public func sessionWasInterrupted(_ session: ARKit::ARSession)
   @objc final public func sessionInterruptionEnded(_ session: ARKit::ARSession)
 }
-@objc @_hasMissingDesignatedInitializers final public class SDKWebSocket : ObjectiveC::NSObject {
-  final public var isConnected: Swift::Bool {
-    get
-  }
-  @objc deinit
-}
 public enum SDKLimit : Swift::Equatable, Swift::Sendable {
   case server
   case manual(Swift::Int)
@@ -4469,6 +4770,9 @@ public struct RecognizedDocument : Swift::Sendable {
   }
   public let profileID: Swift::String
   public var isManualCapture: Swift::Bool {
+    get
+  }
+  public var manualCaptureRejection: IdentifySDK::ManualCaptureRejection? {
     get
   }
   public var frameTexts: [[Swift::String]] {
@@ -4641,6 +4945,10 @@ public class IdentifyManager : @unchecked Swift::Sendable {
   public var isRoomSubscribed: Swift::Bool {
     get
   }
+  public var appointment: IdentifySDK::SDKAppointmentInfo? {
+    get
+  }
+  public var onAppointmentChanged: ((IdentifySDK::SDKAppointmentInfo?) -> Swift::Void)?
   public var callReconnectTimeoutSeconds: Swift::Int
   public var reconnectTimeoutSeconds: Swift::Int
   public var isCallActive: Swift::Bool {
@@ -4680,8 +4988,12 @@ public class IdentifyManager : @unchecked Swift::Sendable {
   }
   public var backgroundTimeoutSeconds: Swift::Double
   public var isBackgroundTimeoutEnabled: Swift::Bool
+  public var screenCaptureProtectionEnabled: Swift::Bool
   public var livenessInitialOrder: [Swift::Int]?
-  public var livenessRandomOrder: [Swift::Int]?
+  public var livenessRandomOrder: [Swift::Int]? {
+    get
+    set
+  }
   public var sdkFrontInfo: IdentifySDK::FrontIdInfo
   public var sdkBackInfo: IdentifySDK::BackIdInfo
   public var idCardFormat: IdentifySDK::SDKIdCardFormat?
@@ -4794,6 +5106,7 @@ public class IdentifyManager : @unchecked Swift::Sendable {
   public var activeComparisonResultSkipModule: Swift::String
   final public let maxAddressPDFFileSize: Swift::Int
   public var livenessRecordingEnabled: Swift::Bool
+  public var selfieWithLivenessVideoEnabled: Swift::Bool
   public var livenessReportEnabled: Swift::Bool
   public var livenessReportInterval: Swift::Int
   public var requestMaxBodySize: Swift::Int
@@ -4841,6 +5154,7 @@ public class IdentifyManager : @unchecked Swift::Sendable {
   public func addModules(moduleList: [Swift::String])
   public func quitSDK(callback: @escaping @_Concurrency::MainActor @Sendable (UIKit::UIViewController) -> ())
   public func exitSDK()
+  public func exitForNoSignLanguageAgent()
   public func skipModule()
   public var isFlowAtLastStep: Swift::Bool {
     get
@@ -5312,6 +5626,16 @@ public enum SDKLog : Swift::Sendable {
     set
   }
   @_Concurrency::MainActor final public var $swlTrueDepthMode: Combine::Published<IdentifySDK::SDKTrueDepthMode>.Combine::Publisher {
+    get
+    @available(macOS 11.0, iOS 14.0, tvOS 14.0, watchOS 7.0, *)
+    set
+  }
+  @Combine::Published<Swift::Bool> @_projectedValueProperty($swlDiagnostics) @_Concurrency::MainActor final public var swlDiagnostics: Swift::Bool {
+    get
+    @available(macOS 10.15, iOS 13.0, tvOS 13.0, watchOS 6.0, *)
+    set
+  }
+  @_Concurrency::MainActor final public var $swlDiagnostics: Combine::Published<Swift::Bool>.Combine::Publisher {
     get
     @available(macOS 11.0, iOS 14.0, tvOS 14.0, watchOS 7.0, *)
     set
@@ -6102,7 +6426,7 @@ public enum SDKRoomBlockKind : Swift::Sendable {
     get
   }
   @_Concurrency::MainActor public init()
-  @_Concurrency::MainActor final public func prepareForSetup()
+  @_Concurrency::MainActor final public func prepareForSetup(viewRegistry registry: IdentifySDK::SDKViewRegistry? = nil)
   @_Concurrency::MainActor final public func start()
   @_Concurrency::MainActor final public func advanceToNextModule()
   @_Concurrency::MainActor final public func insert(_ ids: [Swift::String], before route: IdentifySDK::SDKModuleRoute)
@@ -6154,6 +6478,10 @@ extension IdentifySDK::SDKFlowCoordinator : IdentifySDK::SDKSocketListener {
   final public func stepPassed(module: IdentifySDK::SdkModules?)
   final public func cancel()
   @objc deinit
+}
+extension SwiftUICore::View {
+  @_Concurrency::MainActor @preconcurrency public func sdkScreenCaptureProtected() -> some SwiftUICore::View
+  
 }
 public enum SDKPermission : Swift::String, Swift::CaseIterable, Swift::Sendable {
   case camera
@@ -7603,6 +7931,12 @@ public enum SDKCallNetworkQuality : Swift::Sendable {
     @available(macOS 11.0, iOS 14.0, tvOS 14.0, watchOS 7.0, *)
     set
   }
+  @Combine::Published<Swift::Bool> @_projectedValueProperty($showNoSignLanguageAgent) @_Concurrency::MainActor final public var showNoSignLanguageAgent: Swift::Bool {
+    get
+  }
+  @_Concurrency::MainActor final public var $showNoSignLanguageAgent: Combine::Published<Swift::Bool>.Combine::Publisher {
+    get
+  }
   @Combine::Published<Swift::Bool> @_projectedValueProperty($showLostConnection) @_Concurrency::MainActor final public var showLostConnection: Swift::Bool {
     get
     @available(macOS 10.15, iOS 13.0, tvOS 13.0, watchOS 6.0, *)
@@ -7630,14 +7964,18 @@ public enum SDKCallNetworkQuality : Swift::Sendable {
   @_Concurrency::MainActor final public var localVideoView: UIKit::UIView? {
     get
   }
+  @_Concurrency::MainActor final public let appointment: IdentifySDK::SDKAppointmentController
   @_Concurrency::MainActor override public init()
   @discardableResult
   @_Concurrency::MainActor final public func focusBackCameraAtCenter() -> Swift::Bool
   @discardableResult
   @_Concurrency::MainActor final public func focusBackCamera(at point: CoreFoundation::CGPoint) -> Swift::Bool
+  @objc deinit
   @_Concurrency::MainActor final public func checkSignLangIfNeeded()
   @_Concurrency::MainActor final public func signLangCompleted()
+  @_Concurrency::MainActor final public func confirmNoSignLanguageAgent(coordinator: IdentifySDK::SDKFlowCoordinator)
   @_Concurrency::MainActor final public func acceptCall()
+  @_Concurrency::MainActor final public func exitFromAppointment(coordinator: IdentifySDK::SDKFlowCoordinator)
   @_Concurrency::MainActor final public func terminateCall(coordinator: IdentifySDK::SDKFlowCoordinator)
   @_Concurrency::MainActor final public func verifySMS()
   @_Concurrency::MainActor final public func startRemoteNFC(birthDate: Swift::String, validDate: Swift::String, docNo: Swift::String)
@@ -7646,7 +7984,6 @@ public enum SDKCallNetworkQuality : Swift::Sendable {
   @_Concurrency::MainActor final public func handleReconnectCompletedWithStatus(isWaitingRoom: Swift::Bool, statusType: Swift::String?, coordinator: IdentifySDK::SDKFlowCoordinator)
   @_Concurrency::MainActor final public func finishSDKForDirectThankYou()
   @_Concurrency::MainActor final public func cleanup()
-  @objc deinit
 }
 extension IdentifySDK::SDKCallScreenViewModel : IdentifySDK::SDKSocketListener {
   nonisolated final public func listenSocketMessage(message: IdentifySDK::SDKCallActions)
@@ -7656,6 +7993,9 @@ public struct SDKFocusMark : Swift::Equatable, Swift::Identifiable, Swift::Senda
   public let point: CoreFoundation::CGPoint
   public static func == (a: IdentifySDK::SDKFocusMark, b: IdentifySDK::SDKFocusMark) -> Swift::Bool
   public typealias ID = Foundation::UUID
+}
+extension IdentifySDK::SDKCallScreenViewModel : IdentifySDK::SDKSignLanguageListener {
+  nonisolated final public func signLanguageUnavailable()
 }
 @_Concurrency::MainActor @preconcurrency public struct SDKCallScreenView : SwiftUICore::View, Swift::Sendable {
   @_Concurrency::MainActor @preconcurrency public init()
@@ -7833,6 +8173,9 @@ public enum SDKKeyword : Swift::String, Swift::Sendable {
   case livenessRecordingFailedToUpload
   case livenessRecordingSizeTooLarge
   case livenessRecordingInterrupted
+  case selfieWithLivenessFailureTitle
+  case selfieWithLivenessFailureMessage
+  case selfieWithLivenessFailureAction
   case ovdScanFrontSide
   case ovdFrontAlignGuide
   case ovdFrontRetryAlign
@@ -8106,6 +8449,77 @@ public enum SDKKeyword : Swift::String, Swift::Sendable {
   case roomOccupiedTitle
   case roomOccupiedDesc
   case coreExit
+  case appointmentStatusError
+  case appointmentLoading
+  case appointmentChooseTitle
+  case appointmentChooseDesc
+  case appointmentTalkNow
+  case appointmentTalkNowDesc
+  case appointmentBook
+  case appointmentBookDesc
+  case appointmentSlotsTitle
+  case appointmentSlotsSubtitleOne
+  case appointmentSlotsSubtitleOther
+  case appointmentSlotsLoading
+  case appointmentSlotsError
+  case appointmentSlotsEmpty
+  case appointmentRetry
+  case appointmentBack
+  case appointmentExitTitle
+  case appointmentExitMessage
+  case appointmentExit
+  case appointmentNoChangesTitle
+  case appointmentNoChangesMessage
+  case appointmentPrevious
+  case appointmentContinue
+  case appointmentConfirmTitle
+  case appointmentConfirm
+  case appointmentResultTitle
+  case appointmentResultNote
+  case appointmentOk
+  case appointmentTimeRange
+  case appointmentCardTitle
+  case appointmentCardRemaining
+  case appointmentDurationDayOne
+  case appointmentDurationDayOther
+  case appointmentDurationHourOne
+  case appointmentDurationHourOther
+  case appointmentDurationMinuteOne
+  case appointmentDurationMinuteOther
+  case appointmentChangesLeft
+  case appointmentChangeTime
+  case appointmentJoin
+  case appointmentCancel
+  case appointmentCutoffWarning
+  case appointmentCancelQuestion
+  case appointmentCancelConfirm
+  case appointmentCancelled
+  case appointmentCardNotesTitle
+  case appointmentCardNoteId
+  case appointmentCardNotePlace
+  case appointmentCardNoteJoin
+  case appointmentWaitTitle
+  case appointmentWaitWaiting
+  case appointmentOperatorReady
+  case appointmentQueueFallback
+  case appointmentWaitBookDesc
+  case appointmentConnectionFailed
+  case appointmentErrorSlotFull
+  case appointmentErrorBookingLocked
+  case appointmentErrorChangesExceeded
+  case appointmentErrorChangeWindowClosed
+  case appointmentErrorActiveAppointmentExists
+  case appointmentErrorAppointmentNotFound
+  case appointmentErrorAppointmentDisabled
+  case appointmentErrorGeneric
+  case appointmentWeekdays
+  case appointmentWeekdaysShort
+  case appointmentMonths
+  case appointmentMonthsShort
+  case appointmentDateFormat
+  case appointmentTimeSeparator
+  case callNoSignLanguageAgentTitle
+  case callNoSignLanguageAgentDesc
   public init?(rawValue: Swift::String)
   public typealias RawValue = Swift::String
   public var rawValue: Swift::String {
@@ -8138,6 +8552,7 @@ extension SwiftUICore::Text {
 }
 @_Concurrency::MainActor final public class SDKViewRegistry {
   nonisolated public init()
+  @_Concurrency::MainActor final public var supportsAppointmentFlow: Swift::Bool?
   @_Concurrency::MainActor final public func override<V>(_ route: IdentifySDK::SDKModuleRoute, @SwiftUICore::ViewBuilder _ builder: @escaping @_Concurrency::MainActor @Sendable () -> V) where V : SwiftUICore::View
   @_Concurrency::MainActor final public func custom<V>(_ id: Swift::String, @SwiftUICore::ViewBuilder _ builder: @escaping @_Concurrency::MainActor @Sendable () -> V) where V : SwiftUICore::View
   @objc deinit
@@ -8425,6 +8840,16 @@ public struct SDKFaceObservation : Swift::Sendable {
   @_Concurrency::MainActor final public var onCompleted: (() -> Swift::Void)?
   @_Concurrency::MainActor final public var onSkipRequested: (() -> Swift::Void)?
   @_Concurrency::MainActor final public var onFlowFailed: (() -> Swift::Void)?
+  @_Concurrency::MainActor final public var onModuleFailed: (() -> Swift::Void)?
+  @_Concurrency::MainActor final public var isRecordingEnabled: Swift::Bool {
+    get
+  }
+  @_Concurrency::MainActor final public var alertTitle: Swift::String? {
+    get
+  }
+  @_Concurrency::MainActor final public var alertActionTitle: Swift::String? {
+    get
+  }
   @_Concurrency::MainActor final public var previewSize: CoreFoundation::CGSize {
     get
   }
@@ -8448,6 +8873,7 @@ public struct SDKFaceObservation : Swift::Sendable {
   @_Concurrency::MainActor final public func analyzeNoFace()
   nonisolated final public func analyzeFrame(_ pixelBuffer: CoreVideo::CVPixelBuffer, cameraPosition: AVFoundation::AVCaptureDevice.AVFoundation::Position)
   @_Concurrency::MainActor final public func presentCaptured(image: UIKit::UIImage?)
+  nonisolated final public func recordVideoFrame(_ pixelBuffer: CoreVideo::CVPixelBuffer, at time: CoreMedia::CMTime)
   @objc deinit
 }
 public enum SDKFaceCapturePath : Swift::Equatable, Swift::Sendable {
@@ -8513,7 +8939,7 @@ extension SwiftUICore::View {
   
   @_Concurrency::MainActor @preconcurrency public func idAlert(isPresented: SwiftUICore::Binding<Swift::Bool>, alert: IdentifySDK::IDAlertModel) -> some SwiftUICore::View
   
-  @_Concurrency::MainActor @preconcurrency public func idErrorAlert(_ message: SwiftUICore::Binding<Swift::String?>, title: Swift::String = String(.coreError), onDismiss: (() -> Swift::Void)? = nil) -> some SwiftUICore::View
+  @_Concurrency::MainActor @preconcurrency public func idErrorAlert(_ message: SwiftUICore::Binding<Swift::String?>, title: Swift::String = String(.coreError), buttonTitle: Swift::String = String(.coreOk), onDismiss: (() -> Swift::Void)? = nil) -> some SwiftUICore::View
   
 }
 
@@ -8598,6 +9024,7 @@ public enum SDKFlowEndReason : Swift::String, Swift::Sendable {
   case userEndedCall
   case moduleFailed
   case userExited
+  case noSignLanguageAgent
   case hostQuit
   case hostExit
   case hostForceQuit
@@ -8974,6 +9401,7 @@ extension IdentifySDK::IdentifyManager {
   @_Concurrency::MainActor public func startConnectionSpeedTest(identId: Swift::String? = nil, baseApiUrl: Swift::String? = nil) async throws -> IdentifySDK::SDKSpeedTestResult
   @_Concurrency::MainActor public func verifyKeysOnServer() async throws -> IdentifySDK::SDKKeyReport
 }
+extension IdentifySDK::SDKAppointmentController : Swift::Sendable {}
 extension IdentifySDK::Request.IdentifySDK::State : Swift::Equatable {}
 extension IdentifySDK::Request.IdentifySDK::State : Swift::Hashable {}
 extension IdentifySDK::Request.IdentifySDK::ResponseDisposition : Swift::Equatable {}
@@ -9121,6 +9549,15 @@ extension IdentifySDK::DataGroupId : Swift::Equatable {}
 extension IdentifySDK::DataGroupId : Swift::Hashable {}
 @available(iOS 13, macOS 10.15, *)
 extension IdentifySDK::DataGroupId : Swift::RawRepresentable {}
+extension IdentifySDK::ManualCaptureRejection : Swift::Equatable {}
+extension IdentifySDK::ManualCaptureRejection : Swift::Hashable {}
+extension IdentifySDK::ManualCaptureRejection : Swift::RawRepresentable {}
+extension IdentifySDK::ManualCaptureAction : Swift::Equatable {}
+extension IdentifySDK::ManualCaptureAction : Swift::Hashable {}
+extension IdentifySDK::ManualCaptureAction : Swift::RawRepresentable {}
+extension IdentifySDK::WrongSideGuidance : Swift::Equatable {}
+extension IdentifySDK::WrongSideGuidance : Swift::Hashable {}
+extension IdentifySDK::WrongSideGuidance : Swift::RawRepresentable {}
 extension IdentifySDK::ScannerGuidancePosition : Swift::Hashable {}
 extension IdentifySDK::Session.IdentifySDK::RequestSetup : Swift::Equatable {}
 extension IdentifySDK::Session.IdentifySDK::RequestSetup : Swift::Hashable {}
