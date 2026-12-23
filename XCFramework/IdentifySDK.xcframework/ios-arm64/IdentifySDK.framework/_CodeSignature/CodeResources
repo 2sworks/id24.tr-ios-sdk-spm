@@ -6,7 +6,7 @@
 	<dict>
 		<key>AZERI.json</key>
 		<data>
-		F6XqWcSJTQG/lMxPNQsWZNcdrZ8=
+		5GrHZIaY3dogPX0fJUOTcuZCJvg=
 		</data>
 		<key>AddressConfirmTts_tr.mp3</key>
 		<data>
@@ -14,23 +14,23 @@
 		</data>
 		<key>Assets.car</key>
 		<data>
-		ugZgnkVlJBwoB9Ss9thru2KHOEc=
+		2qKkZs8qQZM0ryH47baEMOll2sY=
 		</data>
 		<key>ENGLISH.json</key>
 		<data>
-		LtciudyNNA7yIsTHh/tT5F3r8rw=
+		151lElf6cc8RbHsq4nU/RK8rBGU=
 		</data>
 		<key>GERMAN.json</key>
 		<data>
-		mVU4cXF9q3Jm0JPQq9Lp11scLPM=
+		gi9WPPqMu0hOp06kda6FjQM4WpU=
 		</data>
 		<key>Headers/IdentifySDK-Swift.h</key>
 		<data>
-		TB5juvvlPCcpNryQkz1zlvZ+804=
+		NHPp0cAXEoB3vLIeFjvKUZHAKK4=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		0o/3Zx4BvFKSS7vfDFeNB9a2DQM=
+		A721mWYZAiGs80ewP+iX0zBqPIo=
 		</data>
 		<key>Inter-Italic.ttf</key>
 		<data>
@@ -42,15 +42,15 @@
 		</data>
 		<key>Modules/IdentifySDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		g549YgosJf3YIOwOLIACRG2PTWo=
+		mcg9JeF6q70rROH9UtwK0iS/tk0=
 		</data>
 		<key>Modules/IdentifySDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		hAkebf0P+mJXEdyQjrvcRS8KdDY=
+		yeJPWUvTZ/SleYzJSVi7HRzPnJQ=
 		</data>
 		<key>Modules/IdentifySDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		vdCo+khSFuNYEG3EqpAHNvKHHbw=
+		WN81R6Pw9S0IUtepxocw4paE02s=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -62,11 +62,11 @@
 		</data>
 		<key>RUSSIAN.json</key>
 		<data>
-		tIIecbK+xLQ96Bo6X7EEWKG6WsE=
+		IxT9lp6rKk54uI5Z+Jy7HDLrdB8=
 		</data>
 		<key>TURKISH.json</key>
 		<data>
-		Ax5j54B10+/6UbnNWDZt0gt4wd4=
+		IfPUi4HC1mYr9fD4amDcGEXjtck=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -75,7 +75,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			0JWcWaRzXuDpM2/CJGPt0g+11HIjIfnZu65rnDM2O/4=
+			wgqwWFaNleciraRGY9tRNKPv3vIJJFiunjbPn7N4zNw=
 			</data>
 		</dict>
 		<key>AddressConfirmTts_tr.mp3</key>
@@ -89,28 +89,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			K1rtgo97sVhwS9gqGd4gHIBFzP5bPn2z5hpmUmPai7w=
+			3QluOUhVPvvuuxNxSHYNz1YZgniArswfJhrpyhpKN+g=
 			</data>
 		</dict>
 		<key>ENGLISH.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LQr24s+PPFkRlxiikdHSKdNRl7gIWTn/pkOcYEd+gU8=
+			DwRIiKIONXg+BJBiIbXlKSqZjW3X9OfdXvb3xIo3x2A=
 			</data>
 		</dict>
 		<key>GERMAN.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			hC8G0CjKQWDOJ1t9eKnwIuZ8V9WeKjxUwmT2b1Rmdgg=
+			vCbG5lXswwZQ/I8HE+iMb+xW6y2lEQTwiFaO7ygx5ms=
 			</data>
 		</dict>
 		<key>Headers/IdentifySDK-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			awsCGRIO+LkIe9aCMRvfqMO0yz6Z0pLeideWnolL0pI=
+			UIlBSWzZE9qAh39ZabRS82S63Fe+8O8QJqmXxBUDdTk=
 			</data>
 		</dict>
 		<key>Inter-Italic.ttf</key>
@@ -131,21 +131,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			SuULFvKSrHO2Hr/X8ATVpbilv65weraHFY1402+99GY=
+			fn2lsObo6Cu83s6Wjme+xHgLgi7THl7k6orp8ZG3+WQ=
 			</data>
 		</dict>
 		<key>Modules/IdentifySDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			emtjqgDOm/djiDHrNNd0lfcSA0ROfXQfpgJ0MuYtJo8=
+			KNvxjnXG65JlGFNMwK6HrRH0EpqUmKCGAOyL4BoWits=
 			</data>
 		</dict>
 		<key>Modules/IdentifySDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mg8lJwMtRdyfMZ/GPPHwPEIADCVitlGPHy1oydUUIm4=
+			CMf81O7HdKFVqVqvDh9brPQ2mnywXC92Q8LRoEgAVJk=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -166,14 +166,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			udE2x41VFZf62qNvdtWiNFi3KHASI5du6B5xeX+UT8c=
+			uHwtAux87E0nHQcICMQiEXaK1ETJC1uXbFOcClc/BjE=
 			</data>
 		</dict>
 		<key>TURKISH.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gPmGF4WqEhuVzqhF47rIFxgBZ49WPneING7HEIzHncQ=
+			8o6L4RyY+oWXKrMgCqHrPgdnMXygOlPVTw30D7Qo7nk=
 			</data>
 		</dict>
 	</dict>
