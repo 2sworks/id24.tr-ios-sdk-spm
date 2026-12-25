@@ -12,7 +12,7 @@ Or adding it to the `dependencies` of your `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/2sworks/id24.tr-ios-sdk-spm", exact: "3.3.2")
+    .package(url: "https://github.com/2sworks/id24.tr-ios-sdk-spm", exact: "3.3.2-26")
 ]
 ```
 

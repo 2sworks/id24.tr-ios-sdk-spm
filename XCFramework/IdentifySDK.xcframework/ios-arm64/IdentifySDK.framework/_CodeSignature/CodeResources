@@ -14,7 +14,7 @@
 		</data>
 		<key>Assets.car</key>
 		<data>
-		ZiP0KOSEEB3Mz9pn3DKTf3sNAzI=
+		2qKkZs8qQZM0ryH47baEMOll2sY=
 		</data>
 		<key>ENGLISH.json</key>
 		<data>
@@ -26,11 +26,11 @@
 		</data>
 		<key>Headers/IdentifySDK-Swift.h</key>
 		<data>
-		Dvc4dIA+3sWRIGAR5s+lpSb7g1I=
+		LU0obGUaVWtI7FndDZmfTzlNyAI=
 		</data>
 		<key>Info.plist</key>
 		<data>
-		yMa5bxLeJP6o6cCvl5PcZc5jijg=
+		jmZrtqjPPUURw9jcXgZq3GnYcl8=
 		</data>
 		<key>Inter-Italic.ttf</key>
 		<data>
@@ -42,15 +42,15 @@
 		</data>
 		<key>Modules/IdentifySDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		ljWN2/tk+gWtnWJbjSEJT6h6O7Y=
+		8tZxEEJ8sz4MLErzhLKCnnI83GE=
 		</data>
 		<key>Modules/IdentifySDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		OItLDHQIfs/ptmqlJPgg9Tdnj9I=
+		rdtrYTHwo4/JtarPeEmheBDuVow=
 		</data>
 		<key>Modules/IdentifySDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		gZzsNkhu8Nc6ZpHftit4tKysL/M=
+		xVhseozzjmq9FnOlr54jEfrWzY8=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -93,7 +93,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			pq7S+4ZIBNC+eb+eW1qgetQFx5YPR+JJnnyxeXrjygM=
+			3QluOUhVPvvuuxNxSHYNz1YZgniArswfJhrpyhpKN+g=
 			</data>
 		</dict>
 		<key>ENGLISH.json</key>
@@ -114,7 +114,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+SA0fY8Y523gzqcfZbngKTOQ8KZLDxDf5qBS+q0xWHo=
+			4+1YdpDR/VxOpgLhyLlzt5Z/PsiHAzJ6wmq+2dU+JhI=
 			</data>
 		</dict>
 		<key>Inter-Italic.ttf</key>
@@ -135,21 +135,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			WtL5mUzxJkXL1usBUsBrlJBKhGZzpNnesNEsSm6MhHc=
+			CIDcZBOxNmIkc26HU0Y9tMLwTV1QZMqQ5URc7XpGnoo=
 			</data>
 		</dict>
 		<key>Modules/IdentifySDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5o4RW+sa4iaVInr8fgHzdyV8hZJPJ4MEvc9eAm0E7ok=
+			7JKrW3Pm35GRO8MBd7YkgSvPuHuWuwJjVg+tSRLvCY0=
 			</data>
 		</dict>
 		<key>Modules/IdentifySDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FA4AF1Frf1CuAISJ8F3uegsWO57btHdn6mI29RA6SFY=
+			6e+dFhT0COLtRG6e3HJuu9roz3qLoukCQSjNgcOho/4=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "IdentifySDK",
-            url: "https://github.com/2sworks/id24.tr-ios-sdk-spm/releases/download/3.3.2/IdentifySDK-3.3.2.xcframework.zip",
-            checksum: "53900719c89d6ad3b499d33284305c5098463fc5891445a231c2e8c03a0af5e0"
+            url: "https://github.com/2sworks/id24.tr-ios-sdk-spm/releases/download/3.3.2-26/IdentifySDK-3.3.2-26.xcframework.zip",
+            checksum: "1baea2d358db0ea1157fdeeb0d516fc321fd02b1a7e96194a700ba8101a97af5"
         ),
         .target(
             name: "IdentifySDKWrapper",
